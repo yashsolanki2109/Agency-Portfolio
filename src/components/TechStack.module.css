@@ -1,0 +1,53 @@
+.techStack {
+  padding: 3rem 0;
+  background: var(--card);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.label {
+  text-align: center;
+  color: var(--muted-foreground);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem 3rem;
+}
+
+.techItem {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--muted-foreground);
+  transition: color 0.3s ease;
+}
+
+.techItem:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .techStack {
+    padding: 5rem 0;
+  }
+
+  .grid {
+    gap: 2rem;
+  }
+  
+  .techItem {
+    font-size: 1.1rem;
+  }
+
+  .label {
+    margin-bottom: 3rem;
+  }
+}
