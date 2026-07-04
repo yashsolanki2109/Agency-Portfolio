@@ -156,3 +156,39 @@
     padding: 2rem 1.5rem;
   }
 }
+
+.phoneInputWrapper {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.countrySelect {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 0.5rem;
+  color: var(--foreground);
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: 95px;
+  text-align: center;
+}
+
+.countrySelect option {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.countrySelect:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+.phoneInput {
+  flex: 1;
+}
+

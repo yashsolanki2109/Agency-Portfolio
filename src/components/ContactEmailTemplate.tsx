@@ -3,12 +3,14 @@ import * as React from 'react';
 interface ContactEmailTemplateProps {
   name: string;
   email: string;
+  whatsapp?: string;
   message: string;
 }
 
 export const ContactEmailTemplate: React.FC<Readonly<ContactEmailTemplateProps>> = ({
   name,
   email,
+  whatsapp,
   message,
 }) => (
   <div style={{ fontFamily: 'sans-serif', padding: '20px', color: '#333' }}>
@@ -17,6 +19,7 @@ export const ContactEmailTemplate: React.FC<Readonly<ContactEmailTemplateProps>>
     <hr style={{ border: 'none', borderTop: '1px solid #eee', margin: '20px 0' }} />
     <p><strong>Name:</strong> {name}</p>
     <p><strong>Email:</strong> {email}</p>
+    {whatsapp && <p><strong>WhatsApp:</strong> {whatsapp}</p>}
     <div style={{ marginTop: '20px', padding: '15px', background: '#f9f9f9', borderRadius: '8px' }}>
       <p><strong>Message:</strong></p>
       <p style={{ whiteSpace: 'pre-wrap' }}>{message}</p>
